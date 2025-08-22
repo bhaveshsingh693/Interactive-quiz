@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Quiz Pro</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <div id="category-screen">
+            <h1 id="quiz-title">Test Your Knowledge!</h1>
+            <p class="category-prompt">Choose a Quiz Category:</p>
+            <div class="category-buttons">
+                <button class="category-button" data-category="history">History</button>
+                <button class="category-button" data-category="science">Science</button>
+                <button class="category-button" data-category="math">Math</button>
+                <button class="category-button" data-category="geography">Geography</button>
+                <button class="category-button" data-category="general-knowledge">General Knowledge</button>
+            </div>
+        </div>
+
+        <div id="quiz-screen" class="hidden">
+            <div class="timer-display">Time Left: <span id="timer"></span>s</div>
+            <div class="question-text" id="question-text">Question goes here</div>
+            <div id="options-container" class="grid grid-cols-1 gap-4">
+            </div>
+            <div class="navigation-buttons">
+                <button id="prev-button" class="nav-button" disabled>Previous</button>
+                <button id="next-button" class="nav-button">Next</button>
+            </div>
+            <div class="score-display">Score: <span id="score">0</span></div>
+        </div>
+
+        <div id="result-screen" class="result-screen hidden">
+            <h2>Quiz Completed!</h2>
+            <p>Your final score is: <span id="final-score">0</span> out of <span id="total-questions">0</span></p>
+            <div class="result-buttons">
+                <button id="play-again-button" class="action-button play-again">Play Again</button>
+                <button id="review-answers-button" class="action-button review-answers">Review Answers</button>
+            </div>
+        </div>
+
+        <div id="review-screen" class="review-screen hidden">
+            <h2>Review Your Answers</h2>
+            <div id="review-questions-container">
+            </div>
+            <button id="back-to-results-button" class="action-button back">Back to Results</button>
+        </div>
+    </div>
+    <div id="message-box" class="message-box">
+        <p id="message-text"></p>
+        <button id="message-ok-button">OK</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
